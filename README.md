@@ -26,16 +26,3 @@ I enjoy exploring different areas of technology, turning ideas into practical so
 - **Full-Stack Development:** Working across frontend and backend technologies.
 - **UI/UX Design:** Creating intuitive, accessible, and user-friendly experiences.
 
----
-
-### 🎯 Current Goals
-
-- Strengthen my software engineering skills.
-- Build real-world projects and applications.
-- Explore AI and machine learning applications.
-- Improve my problem-solving and development skills.
-- Collaborate with other developers and contribute to open-source projects.
-
----
-
-### 🤝 Let's
